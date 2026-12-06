@@ -1,0 +1,3 @@
+# The tests contain secret-like strings on purpose (for example password = "...").
+# Their fake tokens are assembled at runtime, so no complete token is in the source.
+tests/
